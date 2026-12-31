@@ -1,6 +1,6 @@
 cask "warplan" do
-  version "0.8.2"
-  sha256 "e84eca101db3b50e7a8fa15de0bb5e6405e3141a08aa24beae6db028f931acc8"
+  version "0.9.0"
+  sha256 "70cc3fd3ec8464c9371630b018cf77e949feeddc1f672ba828f1da426645210b"
 
   url "https://github.com/Andamio-Ingenieria/warplan/releases/download/v#{version}/Warplan_#{version}_universal.dmg"
   name "Warplan"
